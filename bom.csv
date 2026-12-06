@@ -1,9 +1,11 @@
-Part,Quantity,Link,Price (each),Total
-ESP32 DevKit V1,2,https://www.amazon.com/dp/B081CSJV2V,8,16
-128x64 OLED I2C Display,2,https://www.amazon.com/dp/B08B3M7Z8V,7,14
-4x4 Matrix Keypad,2,https://www.amazon.com/dp/B07QKQK1V2,6,12
-Piezo Buzzer,2,https://www.amazon.com/dp/B07P6MZQK8,2,4
-Jumper Wires (Male/Female),1 pack,https://www.amazon.com/dp/B01LZF1ZSZ,6,6
-Breadboard or PCB Mounting Plate,2,https://www.amazon.com/dp/B07TYQ4Z1P,5,10
-Heat‑shrink Tubing Assortment,1 pack,https://www.amazon.com/dp/B07QKQK1V2,7,7
-Total,,,$69
+Item,Description,Quantity,Unit Price,Total Price
+ESP32-DevKitC,KEAcvise ESP32-DevKitC Development Board (2-Pack),1,Included,Included
+OLED Display,Wishiot 0.96" I2C OLED SSD1306 (2-Pack),1,Included,Included
+Keypad,SazkJere 4x4 Matrix Keypad (2-Pack),1,Included,Included
+LiPo Battery,ConnectorLiter 3.7V 800mAh LiPo JST,2,Included,Included
+Charging Module,TP4056 Type-C LiPo Charger w/ Protection (5-Pack),1,Included,Included
+Slide Switch,WTEYHK SS12D10G5 Micro Slide Switch (50-Pack),1,Included,Included
+Jumper Wires,ELEGOO 120pcs Dupont Jumper Wire Set (M-M, M-F, F-F),1,Included,Included
+Standoffs,BOLTALIVON M2.5x10mm Hex Coupling Nuts (50-Pack),1,Included,Included
+Screws,M2.5 x 6mm Flat Head Machine Screws (50-Pack),1,Included,Included
+Total Cost,All items combined, , ,93.56
