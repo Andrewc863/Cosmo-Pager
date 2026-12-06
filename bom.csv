@@ -1,11 +1,12 @@
-Item,Description,Quantity,Unit Price,Total Price
-ESP32-DevKitC,KEAcvise ESP32-DevKitC Development Board (2-Pack),1,Included,Included
-OLED Display,Wishiot 0.96" I2C OLED SSD1306 (2-Pack),1,Included,Included
-Keypad,SazkJere 4x4 Matrix Keypad (2-Pack),1,Included,Included
-LiPo Battery,ConnectorLiter 3.7V 800mAh LiPo JST,2,Included,Included
-Charging Module,TP4056 Type-C LiPo Charger w/ Protection (5-Pack),1,Included,Included
-Slide Switch,WTEYHK SS12D10G5 Micro Slide Switch (50-Pack),1,Included,Included
-Jumper Wires,ELEGOO 120pcs Dupont Jumper Wire Set (M-M, M-F, F-F),1,Included,Included
-Standoffs,BOLTALIVON M2.5x10mm Hex Coupling Nuts (50-Pack),1,Included,Included
-Screws,M2.5 x 6mm Flat Head Machine Screws (50-Pack),1,Included,Included
-Total Cost,All items combined, , ,93.56
+Item,Description,Quantity,Unit Price,Total Price,Link
+Jumper Wires,ELEGOO 120pcs Multicolored Dupont Wire Set,1,6.98,6.98,"https://www.amazon.com/gp/product/B0FXF1R74Z/ref=ewc_pr_img_7?smid=A27MCP768Z76HQ&psc=1"
+Standoffs,BOLTALIVON M2.5x10 Nylon Hex Coupling Nuts (50pcs),1,8.49,8.49,"https://www.amazon.com/gp/product/B0F9DQLFWN/ref=ewc_pr_img_8?smid=A2MZOQTETWI4YB&psc=1"
+Screws,M2.5 x 6mm Flat Head Machine Screws (50pcs),1,5.99,5.99,"https://www.amazon.com/gp/product/B0D1CCHRHW/ref=ewc_pr_img_9?smid=A25YCO081YQ7C&psc=1"
+Slide Switches,WTEYHK SS12D10G5 Micro Mini Slide Switches (50pcs),1,8.99,8.99,"https://www.amazon.com/gp/product/B09FSYP9XW/ref=ewc_pr_img_6?smid=AGZ7T80P4FHZM&psc=1"
+Charging Module,TP4056 Type-C Li-ion Charger Module (5pcs),1,7.99,7.99,"https://www.amazon.com/gp/product/B0GR9YFMH1/ref=ewc_pr_img_5?smid=A28D4I3C7E5VEX&psc=1"
+LiPo Battery,Liter Energy 3.7V 800mAh LiPo Battery 503048 JST,2,8.59,17.18,"https://www.amazon.com/gp/product/B0HG16821C/ref=ewc_pr_img_4?smid=A27ZIMC62XHFAH&psc=1"
+Keypad,SazkJere 4x4 Matrix Keypad (2pcs),1,11.99,11.99,"https://www.amazon.com/gp/product/B0GC258M8D/ref=ewc_pr_img_3?smid=A1EJDXG7JCF221&psc=1"
+ESP32 Board,KEAcvise ESP32-DevKitC (2-Pack),1,15.96,15.96,"https://www.amazon.com/gp/product/B01EV70C78/ref=ewc_pr_img_1?smid=A2WWHQ25ENKVJ1&th=1"
+OLED Display,Wishiot 0.96 inch I2C OLED Display (2pcs),1,9.99,9.99,"https://www.amazon.com/gp/product/B0HB37XKF4/ref=ewc_pr_img_2?smid=A1M2PL8M197E6O&psc=1"
+Shipping,Amazon Standard Shipping,1,0.00,0.00,
+Total Cost,All items combined,,93.56,93.56,
