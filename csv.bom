@@ -1,0 +1,9 @@
+Part,Quantity,Link,Price (each),Total
+ESP32 DevKit V1,2,https://www.amazon.com/dp/B081CSJV2V,8,16
+128x64 OLED I2C Display,2,https://www.amazon.com/dp/B08B3M7Z8V,7,14
+4x4 Matrix Keypad,2,https://www.amazon.com/dp/B07QKQK1V2,6,12
+Piezo Buzzer,2,https://www.amazon.com/dp/B07P6MZQK8,2,4
+Jumper Wires (Male/Female),1 pack,https://www.amazon.com/dp/B01LZF1ZSZ,6,6
+Breadboard or PCB Mounting Plate,2,https://www.amazon.com/dp/B07TYQ4Z1P,5,10
+Heat‑shrink Tubing Assortment,1 pack,https://www.amazon.com/dp/B07QKQK1V2,7,7
+Total,,,$69
