@@ -24,5 +24,6 @@ A custom ESP32-based pager with T9 texting, MQTT messaging, an OLED display, buz
 ## 🎨 Pixel Art (Piskel)
 All screen graphics were created in Piskel and exported as PNGs.  
 These are stored in the `/assets` folder and converted into byte arrays for the OLED.
+# Wiring diagram for cosmo-pager 
+<img width="545" height="495" alt="image" src="https://github.com/user-attachments/assets/a5b2892b-4d16-4f77-bdb1-e738fa4f6d5c" />
 
-## 📁 Project Structure
