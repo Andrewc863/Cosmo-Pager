@@ -1,5 +1,5 @@
-# Entry 1 — Getting Started
+# December 6, 2026: Wiring Setup
 
-Today I added the BOM, wiring diagram, and organized the repo for Fabricate.
-This is the first step toward building the Cosmo Pager.
-<img width="601" height="507" alt="image" src="https://github.com/user-attachments/assets/5a5fd2de-ffba-43f6-9886-b71ee99e293c" />
+Today I created the wiring layout for the Cosmo Pager using Wokwi.
+
+<img width="545" height="495" alt="Wokwi Wiring" src="https://github.com/user-attachments/assets/a5b2892b-4d16-4f77-bdb1-e738fa4f6d5c" />
