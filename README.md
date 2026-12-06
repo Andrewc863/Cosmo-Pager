@@ -27,4 +27,6 @@ These are stored in the `/assets` folder and converted into byte arrays for the 
 # Wiring diagram for cosmo-pager 
 <img width="545" height="495" alt="image" src="https://github.com/user-attachments/assets/a5b2892b-4d16-4f77-bdb1-e738fa4f6d5c" />
 
-This project uses off‑the‑shelf modules (ESP32, OLED, keypad) and does not require a custom PCB.
+This project uses off‑the‑shelf modules (ESP32, OLED, keypad) and does not require a custom PCB.\
+
+CAD files will be added after the enclosure design is completed.
